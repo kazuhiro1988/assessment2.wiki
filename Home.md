@@ -3,3 +3,6 @@
 ## 使い方
 
 あなたの名前を入力して、診断するボタンをおしてください。
+
+[こちらのリンクから飛べます](https://kazuhiro1988.github.io/assessment2/assessment.html)
+
