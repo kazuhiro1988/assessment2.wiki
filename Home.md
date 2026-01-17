@@ -6,3 +6,6 @@
 
 [こちらのリンクから飛べます](https://kazuhiro1988.github.io/assessment2/assessment.html)
 
+## 診断結果
+
+[こちら](Results)
